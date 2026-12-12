@@ -1,2 +1,2 @@
 # DSCI-D_515_Final_Project_Code
-This is the repo with the code for the final project. The original code for SEA-RAFT from the original authors is not included here. All of this is our code for our project. 
+This is the repo with the code for the final project. The original code for SEA-RAFT from the original authors is not included here. All of this is our code for our project. We took care to ensure that the source code for SEA-RAFT would not be disturbed. This was preserve the integrity and project consistency with the original authors. Thus, we chose to write scripts that could run the experiments without editing the source code of the original authors of SEA-RAFT.
